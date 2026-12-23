@@ -80,4 +80,4 @@ This app uses root access and ADB. Use it only on devices you own. You are respo
 
 ## License
 
-MIT, or choose your own license.
+MIT
